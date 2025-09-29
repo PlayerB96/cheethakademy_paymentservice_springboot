@@ -1,0 +1,2 @@
+# Request GET para prueba “Hola Mundo”
+GET http://localhost:8080/api/v1/payments
